@@ -2,5 +2,6 @@ The base command is `!cointrust`, so every command should look like `!cointrust 
 
 | parameter  | Result |
 | ------------- | ------------- |
-| username  | The name of a user you want to check upon.|
-| help  | Displays a call for help  |
+| donate  | Displays my BTC Address for donations :)|
+| lookup  | Issue the lookup command (expects a user parameter)|
+| help  | Displays a link to this Wiki  |
