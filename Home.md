@@ -1,2 +1,2 @@
-Welcome to the TrustyBot wiki!  
+Welcome to the MaidBot wiki!  
 I still have to do a lot here, I guess... Don't know...
