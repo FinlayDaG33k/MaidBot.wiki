@@ -3,7 +3,7 @@
 | Goal  | What it does |
 | ------------- | ------------- |
 | Add a command limited | limit the amount of commands users can run per minute |
-| Add a currency converter  | A command to check the currency values (`!maidbot 65535 bits eur`)|
+| Add a currency converter  | A command to check the currency values (`!maidbot worth 65535 bits eur`)|
 | Transaction Notifier | Give a user a notification when their BTC Transactions are complete|
 
 ### Donation Goals
