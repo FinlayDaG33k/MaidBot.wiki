@@ -9,6 +9,6 @@
 ### Donation Goals
 
 | Goal  | What it does | When I will do it (Total donation amount)|
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 | Rewrite MaidBot in node.js  | well ehm... rewrite MaidBot in node.js?| 100 Euro |
 | Put MaidBot on a dedicated Server | Build a dedicated server for MaidBot so she can run a lot smoother! | 1000 Euro |
