@@ -11,4 +11,4 @@
 
 | Goal  | What it does | When I will do it (Total donation amount)|
 | ------------- | ------------- | ------------- |
-| Rewrite MaidBot in node.js  | well ehm... rewrite MaidBot in node.js?| 50 Euro|
+| Rewrite MaidBot in node.js  | well ehm... rewrite MaidBot in node.js?| 200 Euro|
