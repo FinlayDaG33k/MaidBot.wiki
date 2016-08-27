@@ -1,0 +1,10 @@
+Since MartinBot went down, I've added a reputation function to MaidBot.  
+Here are some examples:  
+  
+| command  | Result |
+| ------------- | ------------- |
+| `!maidbot rep`  | Displays your own reputation|
+| `!maidbot rep FinlayDaG33k` | Will display the reputation of user `FinlayDaG33k`|
+| `!maidbot rep FinlayDaG33k ls`  | Will display who gave user `FinlayDaG33k` rep, with messages (if any)|
+| `!maidbot rep FinlayDaG33k +`  | Will give user `FinlayDaG33k` a `+` (positive) reputation|
+| `!maidbot rep FinlayDaG33k -`  | Will give user `FinlayDaG33k` a `-` (negative) reputation|
