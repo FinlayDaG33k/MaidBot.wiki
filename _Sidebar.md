@@ -1,0 +1,5 @@
+* [Home](/FinlayDaG33k/MaidBot/wiki)
+* [Adding someone to Cointrust](/FinlayDaG33k/MaidBot/wiki/Adding-someone-to-Cointrust)
+* [Commands](/FinlayDaG33k/MaidBot/wiki/Commands)
+    * [Rep](/FinlayDaG33k/MaidBot/wiki/Rep)
+* [Goals](/FinlayDaG33k/MaidBot/wiki/Goals)
