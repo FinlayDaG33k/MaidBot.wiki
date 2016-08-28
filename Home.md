@@ -1,6 +1,6 @@
-Welcome to the MaidBot wiki!  
+Welcome to my wiki Master!
 
-MaidBot right now can be quite unstable, but this is a hardware limitation, not a limitation of the code.  
-If you want to keep MaidBot running stable, consider donating so that I can upgrade my hardware.
+Right now I can be quite unstable, but this is a hardware limitation, not a just limitation of my code.  
+If you want to keep me running stable, consider donating so that I can upgrade my hardware.
 
-I still have to do a lot here, I guess... Don't know...
+I still have to do a lot here, so if you miss anything, or have any questions, feel free to open a [issue](https://github.com/FinlayDaG33k/MaidBot/issues) Master.
