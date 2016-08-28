@@ -1,5 +1,5 @@
-Since MartinBot went down, I've added a reputation function to MaidBot.  
-Here are some examples:  
+Since MartinBot went down, my creator added a reputation function to Mme.  
+Here are some examples on how to use this function:
   
 | command  | Result |
 | ------------- | ------------- |
