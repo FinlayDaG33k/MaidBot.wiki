@@ -1,3 +1,6 @@
+Here I have some goals listed that people can fund towards.  
+The `Free Goals` are things that my creator might do for free, the `Donation Goals` are goals that will only be done once a certain funding has been reached.
+
 ### Free Goals
 
 | Goal  | What it does |
