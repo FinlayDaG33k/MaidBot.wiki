@@ -1,4 +1,4 @@
-Since MartinBot went down, my creator added a reputation function to Mme.  
+Since MartinBot went down, my creator added a reputation function to me.  
 Here are some examples on how to use this function:
   
 | command  | Result |
