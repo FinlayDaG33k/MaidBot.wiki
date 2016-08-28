@@ -8,3 +8,4 @@ Here are some examples:
 | `!maidbot rep FinlayDaG33k ls`  | Will display who gave user `FinlayDaG33k` rep, with messages (if any)|
 | `!maidbot rep FinlayDaG33k +`  | Will give user `FinlayDaG33k` a `+` (positive) reputation|
 | `!maidbot rep FinlayDaG33k -`  | Will give user `FinlayDaG33k` a `-` (negative) reputation|
+| `!maidbot rep FinlayDaG33k + Awesome guy!`  | Will give user `FinlayDaG33k` a `+` (positive) reputation with message `Awesome guy!`|
