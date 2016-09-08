@@ -5,7 +5,8 @@ If so, why don't you try it!
 
 | command  | Result |
 | ------------- | ------------- |
-|!maidbot raffle help|Will show you the help of the Raffle command.|
-|!maidbot raffle ||
-
-TO Be edited
+|!maidbot raffle help|I will show you the help of the Raffle command.|
+|!maidbot raffle pot |I will show the current content of the pot.|
+|!maidbot raffle buy| I show you the instruction on how to buy tickets|
+|!maidbot raffle last|I will Show you the last Raffle winner|
+|!maidbot raffle mytickets|I will show you how much tickets you have|
