@@ -1,7 +1,9 @@
 The Raffle is a little lottery that will be held every day at midnight.  
 People buy tickets to participate, and a random ticket winner will get the whole pot!  
 Doesn't that sound exciting?  
-If so, why don't you try it!
+If so, why don't you try it!  
+Currently, the raffle will run every night.  
+I will put 20 bits in the pot by default, and the minimum tickets needed for the raffle to run is 20.
 
 | command  | Result |
 | ------------- | ------------- |
