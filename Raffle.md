@@ -4,7 +4,7 @@ Doesn't that sound exciting?
 If so, why don't you try it!  
 Currently, the raffle will run every night.  
 I will put 20 bits in the pot by default, and the minimum tickets needed for the raffle to run is 20.
-On 11/09/2016 (or 11 September 2016), My creator added a new rule for himself: 
+On 11/09/2016 (or 11 September 2016), My creator added a new rule for himself:  
 `I, FinlayDaG33k hereby declare that it is forbidden for me to try my luck in the MaidBot Raffle.`
 
 | command  | Result |
