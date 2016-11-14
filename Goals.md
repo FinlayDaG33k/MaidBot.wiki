@@ -5,12 +5,12 @@ The `Free Goals` are things that my creator might do for free, the `Donation Goa
 
 | Goal  | What it does | Status |
 | ------------- | ------------- | ------------- |
-| Add a command limiter | limit the amount of commands users can run per minute | |
 | Add a currency converter  | A command to check the currency values (`!maidbot worth 65535 bits eur`)| |
 | Transaction Notifier | Give a user a notification when their BTC Transactions are complete| |
-| API | Build a API to access MaidBot's statistics | |
+| API | Build a API to access MaidBot's statistics | Finished|
 | Add Reputation stuff| Give users the ability to give reputation to users| Finished|
 | Rewrite MaidBot in node.js | well ehm... rewrite MaidBot in node.js?| Finished|
+| Add a command limiter | limit the amount of commands users can run per minute | Finished|
 
 ### Donation Goals
 
